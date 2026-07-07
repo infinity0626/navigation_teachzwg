@@ -6,4 +6,11 @@ __pycache__/
 .venv/
 venv/
 day01_dev_tools/workspace/
-
+*.pyc
+*.pyo
+.env
+dist/
+build/
+*.egg-info/
+.DS_Store
+.sh
