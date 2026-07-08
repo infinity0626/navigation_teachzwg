@@ -1,16 +1,31 @@
+# Python
 __pycache__/
 *.py[cod]
 *.log
-.vscode/
-.idea/
-.venv/
-venv/
-day01_dev_tools/workspace/
 *.pyc
 *.pyo
+.venv/
+venv/
 .env
-dist/
+
+# IDE
+.vscode/
+.idea/
+
+# ROS2 build files
 build/
+install/
+log/
+
+# Python package
+dist/
 *.egg-info/
+
+# OS
 .DS_Store
-.sh
+
+# Archive
+*.zip
+
+# Shell
+*.sh
